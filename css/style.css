@@ -1,0 +1,106 @@
+header,
+footer {
+    background-color: #b30000;
+    color: white;
+}
+
+header {
+    z-index: 1050;
+}
+
+.navbar {
+    background-color: #b30000;
+    
+}
+
+.navbar a {
+    color: white !important;
+    font-weight: 500;
+}
+
+/* Banner Section */
+.banner {
+    min-height: 100vh; /* safer than height */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('../images/bgImage.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.results-box {
+    min-height: 140px;
+}
+
+/* Banner Text Animation */
+.banner h1 {
+    animation: fadeDown 1.5s ease;
+}
+
+.banner p {
+    animation: fadeUp 1.5s ease;
+    animation-delay: 0.5s;
+    animation-fill-mode: both;
+}
+/* Modern Loader */
+.modern-loader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Spinner Design */
+.spinner {
+    width: 55px;
+    height: 55px;
+    border: 6px solid #f3f3f3;
+    border-top: 6px solid #b30000;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    box-shadow: 0 0 15px rgba(179, 0, 0, 0.3);
+}
+
+.modern-loader p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+    font-weight: 500;
+}
+
+/* Spinner Animation */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Indian Post Office</title>
+    <!--External CSS-->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+<header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="#">Indian Post Office</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#pincode-section">Search by Pincode</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#branch-section">Search by Branch</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+</header>
+
+
+<!-- Banner -->
+<section class="banner">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <h1 class="display-4 fw-bold">Welcome to Indian Postal Services</h1>
+                <p class="lead mt-3">
+                    India Post is the world’s largest postal network providing mail delivery, banking,
+                    insurance, logistics, and retail services across urban and rural India. With over
+                    1.5 lakh post offices, it connects millions of citizens every day and plays a crucial
+                    role in communication, commerce, and financial inclusion.
+                </p>
+                <p>
+                    The Indian Postal Service offers services such as Speed Post, Registered Mail, Parcel
+                    Services, Savings Schemes, Postal Life Insurance, Money Transfer, and support for
+                    e-commerce deliveries. It acts as a lifeline for rural communities by enabling access
+                    to government schemes, digital services, and secure financial facilities.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Search by Pincode -->
+<!-- Search by Pincode -->
+<section id="pincode-section" class="section-padding bg-light">
+    <div class="container text-center">
+        <h2 class="mb-4">Search by Pincode</h2>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+
+                <div class="input-group">
+                    <input type="text" class="form-control" id="pincode-input" placeholder="Enter Pincode">
+                    <button class="btn btn-danger" id="pincode-search">Search</button>
+                </div>
+
+                <!-- Modern Loader -->
+                <div class="modern-loader d-none" id="pincode-loader">
+                    <div class="spinner"></div>
+                    <p>Fetching post office details...</p>
+                </div>
+
+                <div class="card mt-4 results-box">
+                    <div class="card-body" id="pincode-results"></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Search by Branch -->
+<section id="branch-section" class="section-padding">
+    <div class="container text-center">
+        <h2 class="mb-4">Search by Branch</h2>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="text" class="form-control" id="branch-input" placeholder="Enter Branch Name">
+                    <button class="btn btn-danger" id="branch-search">Search</button>
+                </div>
+                <div class="modern-loader d-none" id="branch-loader">
+                    <div class="spinner"></div>
+                    <p>Fetching post office details...</p>
+                </div>
+                <div class="card mt-4 results-box">
+                    <div class="card-body" id="branch-results">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-3">
+    <p class="mb-0">© 2026 Indian Post Office. All Rights Reserved.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./js/postalApi.js"></script>
+</body>
+</html>
